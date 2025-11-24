@@ -9,9 +9,9 @@ import org.openqa.selenium.support.PageFactory;
 
 import Utils.UtilClass;
 
-public class CoveragesPage extends UtilClass{
+public class BN100CoveragesPage extends UtilClass{
 	WebDriver driver;
-	public CoveragesPage(WebDriver driver) {
+	public BN100CoveragesPage(WebDriver driver) {
 		this.driver = driver;
 		PageFactory.initElements(driver, this);
 	}
@@ -129,8 +129,8 @@ public class CoveragesPage extends UtilClass{
 	@FindBy(xpath="//input[@name='MGACommissionPercentage']")
 	WebElement mgaComm;
 
-      @FindBy(xpath="(//button[@name='RefreshPremium'])[3]")
-      WebElement refreshpremium;
+	@FindBy(xpath="(//button[@name='RefreshPremium'])[3]")
+	WebElement refreshpremium;
 	
 	@FindBy(xpath="//button[@name='next']")
 	WebElement nxtBtn;

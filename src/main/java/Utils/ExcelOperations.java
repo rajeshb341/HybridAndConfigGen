@@ -25,7 +25,8 @@ public class ExcelOperations extends UtilClass {
 			 String filepath = "C:\\Users\\rajesh_b\\eclipse-workspace\\RTConnect_Configured\\RTConnect_Configured\\src\\test\\resources\\finalData_Configured.xlsx";
 			try {
 				filepath = openConfig("file_path");
-			} catch (IOException e) {
+			} catch (IOException e) 
+			{
 				// TODO Auto-generated catch block
 				e.printStackTrace();
 			}
@@ -51,18 +52,19 @@ public class ExcelOperations extends UtilClass {
 			   }
 			   objData[i][0] = inputData;
 			   //System.out.println(objData);
-		   }
-    	 
-		return objData;
-    	  
+		   }    	 
+		return objData;   	  
       }
 	 
 	 public static void writeData(int currRow,String submissionNo) throws IOException {
 		 String filepath="C:\\Users\\rajesh_b\\eclipse-workspace\\RTConnect_Configured\\RTConnect_Configured\\src\\test\\resources\\finalData_Configured.xlsx";
-		try 
+		
+		 try 
 		{
 			filepath = openConfig("file_path");
-		} catch (IOException e) {
+		} 
+		catch (IOException e) 
+		{
 			// TODO Auto-generated catch block
 			e.printStackTrace();
 		}

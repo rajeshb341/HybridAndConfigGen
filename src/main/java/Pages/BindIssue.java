@@ -62,13 +62,7 @@ public class BindIssue extends UtilClass
 		String currSno = inputData.get("Sno");
 		int currRow = Integer.parseInt(currSno);
 		ExcelOperations.writeData(currRow,PolicyNumber);
-	}	
-	
-	
-	
-	
-	
-	
+	}		
 
 	public void issueBinderPage(HashMap<String,String> inputData, BindIssuePO BindPO)
 	{
@@ -87,18 +81,21 @@ public class BindIssue extends UtilClass
 			System.out.println("Clearance not available");
 		}		
 		
-		if(home.offName.equalsIgnoreCase("Houston"))
+		if(home.offName.equals("Houston"))
 		{	
-			String CovAValue = BindPO.PolicyNoInput.getAttribute("value");
-			if(CovAValue.contains("CPLQ"))
-			{	
-				scroll(driver, BindPO.CreateBindCoverLetter);
-			}
-			else
-			{
-		    	actions(driver).click(BindPO.PolicyNoInput).keyDown(Keys.CONTROL).sendKeys("a").keyUp(Keys.CONTROL).sendKeys(Keys.BACK_SPACE).build().perform();
-				enterData(driver, BindPO.PolicyNoInput, "NB"+inputData.get("Test_case_id"));
-			}
+			dropDownFunction(driver, BindPO.ContractSelection, inputData.get("IssueBinderContract"));
+			loaderValidation(driver);
+			
+//			String CovAValue = BindPO.PolicyNoInput.getAttribute("value");
+//			if(CovAValue.contains("CPLQ"))
+//			{	
+//				scroll(driver, BindPO.CreateBindCoverLetter);
+//			}
+//			else
+//			{
+//		    	actions(driver).click(BindPO.PolicyNoInput).keyDown(Keys.CONTROL).sendKeys("a").keyUp(Keys.CONTROL).sendKeys(Keys.BACK_SPACE).build().perform();
+//				enterData(driver, BindPO.PolicyNoInput, "NB"+inputData.get("Test_case_id"));
+//			}
 		}
 		
 		List<WebElement> NameAvailability = driver.findElements(By.xpath("//input[@name='PrincipalFirstName']"));	

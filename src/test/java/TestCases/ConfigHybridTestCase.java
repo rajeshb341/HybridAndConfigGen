@@ -20,7 +20,7 @@ public class ConfigHybridTestCase {
      InsuredDetails insured; 
      LocationDetails location;
      CarrierSelectionPage carrier;
-     CoveragesPage coverage;
+     BN100CoveragesPage coverage;
      CoveragesHouston covHouston;
      QuoteSummaryPage quote;
      IssuePolicy policy;
@@ -69,7 +69,7 @@ public class ConfigHybridTestCase {
 			  } 
 			  else 
 			  {
-				  coverage = new CoveragesPage(driver); 
+				  coverage = new BN100CoveragesPage(driver); 
 				  coverage.updateCoverages(inputData); 
 			  }
 //			  	
@@ -94,7 +94,7 @@ public class ConfigHybridTestCase {
 			    CancelRei = new CancelAndReinstateBN100(driver);
 	    		CancelRei.CanceReinstateHandler(inputData, CancelBN100PO);
 			}
-			else
+			else if(inputData.get("OfficeName").equals("Houston"))
 			{
 				CancelHoustonPO = new CancelReinstatePOHouston(driver);
 	    		CancelHouston = new CancelAndReinstateHouston(driver);

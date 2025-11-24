@@ -51,5 +51,10 @@ public class BindIssuePO
 	
 	@FindBy(xpath="//h6[text()='Documents']")
 	public WebElement DocText;
+	
+	@FindBy(id="ContractName")
+	public WebElement ContractSelection;
 
+	
+	
 }

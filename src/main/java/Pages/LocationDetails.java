@@ -3,6 +3,7 @@ package Pages;
 import java.io.IOException;
 import java.time.Duration;
 import java.util.HashMap;
+import java.util.List;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.Keys;
@@ -124,6 +125,8 @@ public class LocationDetails extends UtilClass{
 		loaderValidation(driver);
 		 waitInSeconds(driver,6);
 		 
+		 Actions actions = new Actions(driver);
+		 
          selectAddress(driver,LocAddress,inputData.get("Insured_Address"),address);
 
          WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
@@ -193,24 +196,35 @@ public class LocationDetails extends UtilClass{
     			enterData(driver, sqFt, inputData.get("Sq_Ft"));
     		}
     	}	
-   	
+//    	String YearBuilt = "";
     	waitInSeconds(driver, waitTime);    	
 		yearBuilt.click();		
-		for(int i = 1; i <= 4; i++ )
-    	{
-    		String YearBuilt = yearBuilt.getAttribute("value");
-    		if(!YearBuilt.contains(inputData.get("Year_Built")) || YearBuilt.isEmpty())
-    		{
-    	    	actions(driver).click(yearBuilt).keyDown(Keys.CONTROL).sendKeys("a").keyUp(Keys.CONTROL).sendKeys(Keys.BACK_SPACE).build().perform();
-    			enterData(driver, yearBuilt, inputData.get("Year_Built"));
-    		}
-    	}	
+//		for(int i = 1; i <= 4; i++ )
+//    	{
+//    		 YearBuilt = yearBuilt.getAttribute("value");
+//    		if(!YearBuilt.contains(inputData.get("Year_Built")) || YearBuilt.isEmpty())
+//    		{
+//    	    	actions(driver).click(yearBuilt).keyDown(Keys.CONTROL).sendKeys("a").keyUp(Keys.CONTROL).sendKeys(Keys.BACK_SPACE).build().perform();
+//    			enterData(driver, yearBuilt, inputData.get("Year_Built"));
+//    		}
+//    	}	
 		
-		waitInSeconds(driver, waitTime);		
+		while (!yearBuilt.getAttribute("value").isEmpty()) 
+		{
+			actions.sendKeys(Keys.BACK_SPACE).perform();
+			
+        }
+				
+		if(yearBuilt.getAttribute("value").contains(""))
+		{
+			enterData(driver, yearBuilt, inputData.get("Year_Built"));
+		}
+		
+		waitInSeconds(driver, waitTime);
 		scrollToEnd(driver,saveBtn);
 		waitToBeVisible(driver,saveBtn);			
-		click(driver,saveBtn);
-		
+		click(driver,saveBtn);	
+			
 		waitInSeconds(driver,4);
 		loaderValidation(driver);
 		waitUntilToastifyDisappears(driver,toastify);

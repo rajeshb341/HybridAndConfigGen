@@ -45,13 +45,19 @@ public class HomePage extends UtilClass {
 	public void selectOfficeDetails(HashMap<String,String> inputData) throws InterruptedException, IOException
 	{
 		pageLoadWait(driver);
-		click(driver,homeBtn);
-		waitInSeconds(driver, 2);
-		click(driver, changeBtn);
-		pageLoadWait(driver);	
-		offName = inputData.get("OfficeName");
-		selectOffice(driver, officeBtn, offName);
-		noListDropdown(driver,underwriterdropdown,inputData.get("AssignedUnderwriter"));
-	    click(driver, updateBtn);
+		
+			click(driver,homeBtn);
+			waitInSeconds(driver, 2);
+		if(inputData.get("Sno").equals("1"))
+		{
+				click(driver, changeBtn);
+				pageLoadWait(driver);	
+				offName = inputData.get("OfficeName");
+				
+					selectOffice(driver, officeBtn, offName);
+				
+				noListDropdown(driver,underwriterdropdown,inputData.get("AssignedUnderwriter"));
+			    click(driver, updateBtn);  
+		}   
 	}
 }

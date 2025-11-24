@@ -107,6 +107,13 @@ public class CarrierSelectionPage extends UtilClass{
 	@FindBy(xpath="//input[@placeholder='Verisk Replacement Cost Value']")
 	WebElement VeriskCovA;
 	
+	@FindBy(id="CarrierDisplayName")
+	WebElement CarSelectionDropDown;
+	
+	@FindBy(id="ContractName")
+	WebElement ConSelectionDropDown;
+	
+	
 	public void selectCarrier(HashMap<String,String> inputData) {
 		//selectDate(driver,effDate,inputData.get("Effective_Date"));
 		pageLoadWait(driver);
@@ -152,7 +159,8 @@ public class CarrierSelectionPage extends UtilClass{
 			ho8Policy.click();
 		}
 		
-		if(policyForm.equals("DP3")) {
+		if(policyForm.equals("DP3")) 
+		{
 			dp3Policy.click();
 		}
 		
@@ -162,6 +170,15 @@ public class CarrierSelectionPage extends UtilClass{
 		
 		loaderValidation(driver);
 		waitInSeconds(driver,2);
-		click(driver,adjustCoverages);		
+		if(inputData.get("OfficeName").equals("Houston")) 
+		{		
+			dropDownFunction(driver, CarSelectionDropDown, inputData.get("CarrierName"));
+			loaderValidation(driver);
+			waitInSeconds(driver,2);
+			dropDownFunction(driver, ConSelectionDropDown, inputData.get("ContractName"));
+		}
+		loaderValidation(driver);
+		click(driver,adjustCoverages);	
+		loaderValidation(driver);		
 	}
 }
