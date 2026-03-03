@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <projectDescription>
+<<<<<<< HEAD
 	<name>RTConnect_ReWork_Configured2</name>
+=======
+	<name>RTConnect_Configured</name>
+>>>>>>> 86834e4f60ac246f39c4c290b68769425b323f03
 	<comment></comment>
 	<projects>
 	</projects>
