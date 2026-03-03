@@ -6,6 +6,10 @@
   <component name="ChangeListManager">
     <list default="true" id="10beb122-79c4-4d4c-9ddc-553d576c630b" name="Changes" comment="">
       <change afterPath="$PROJECT_DIR$/.classpath" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/finalData_Configured.xlsx" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
@@ -17,6 +21,7 @@
       <change afterPath="$PROJECT_DIR$/src/main/java/PageObjects/CancelReinstateBN100PO.java" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/src/main/java/PageObjects/CancelReinstatePOHouston.java" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/src/main/java/PageObjects/EndorsementPO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/PageObjects/HomePagePO.java" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/src/main/java/PageObjects/InsuredPO.java" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/src/main/java/PageObjects/SubjecivityQuotePO.java" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/src/main/java/Pages/AgencyAndAgent.java" afterDir="false" />
@@ -38,6 +43,7 @@
       <change afterPath="$PROJECT_DIR$/src/main/java/Utils/CustomListener.java" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/src/main/java/Utils/ExcelOperations.java" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/src/main/java/Utils/UtilClass.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/TestCases/ConfigHybridProdDev.java" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/src/test/resources/finalData_Configured.xlsx" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/target/.gitignore" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/test-output/Default suite/Default test.html" afterDir="false" />
@@ -82,21 +88,22 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;TestNG.ConfigHybridProdDev.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.D:/Automation files/RT Script/RTConnect_ReWork_Configured2/ConfigAndHybridUpdated/testng.xml.executor&quot;: &quot;Run&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;Merging ConfigAndHybrid&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;D:/Automation files/RT Script/RTConnect_ReWork_Configured2/ConfigAndHybridUpdated&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "TestNG.ConfigHybridProdDev.executor": "Run",
+    "TestNG.D:/Automation files/RT Script/RTConnect_ReWork_Configured2/ConfigAndHybridUpdated/testng.xml.executor": "Run",
+    "git-widget-placeholder": "Merging ConfigAndHybrid",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/Automation files/RT Script/RTConnect_ReWork_Configured2/ConfigAndHybridUpdated",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0"
   }
-}</component>
+}]]></component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="10beb122-79c4-4d4c-9ddc-553d576c630b" name="Changes" comment="" />
