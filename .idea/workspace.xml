@@ -6,8 +6,6 @@
   <component name="ChangeListManager">
     <list default="true" id="10beb122-79c4-4d4c-9ddc-553d576c630b" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/reports/ExtentReport.html" beforeDir="false" afterPath="$PROJECT_DIR$/reports/ExtentReport.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Config/Config.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Config/Config.properties" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/resources/finalData_Configured.xlsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/finalData_Configured.xlsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -18,6 +16,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "rajeshb341"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/rajeshb341/qa-automation-core.git",
+    "accountId": "bef70774-c614-4686-8ac2-589b63c66909"
+  }
+}]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 6
 }</component>
