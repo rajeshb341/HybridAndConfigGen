@@ -5,72 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="10beb122-79c4-4d4c-9ddc-553d576c630b" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.classpath" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/finalData_Configured.xlsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/reports/ExtentReport.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Base/BaseClass.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Config/Config.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/PageObjects/AgencyAgentPO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/PageObjects/BindIssuePO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/PageObjects/CancelReinstateBN100PO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/PageObjects/CancelReinstatePOHouston.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/PageObjects/EndorsementPO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/PageObjects/HomePagePO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/PageObjects/InsuredPO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/PageObjects/SubjecivityQuotePO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Pages/AgencyAndAgent.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Pages/BN100CoveragesPage.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Pages/BindIssue.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Pages/CancelAndReinstateBN100.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Pages/CancelAndReinstateHouston.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Pages/CarrierSelectionPage.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Pages/CoveragesHouston.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Pages/Endorsement.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Pages/FindPolicy.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Pages/HomePage.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Pages/InsuredDetails.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Pages/IssuePolicy.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Pages/LocationDetails.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Pages/LoginPage.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Pages/QuoteSummaryPage.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Pages/SubjectivityQuote.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Utils/CustomListener.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Utils/ExcelOperations.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Utils/UtilClass.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/TestCases/ConfigHybridProdDev.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/resources/finalData_Configured.xlsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/target/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-output/Default suite/Default test.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-output/Default suite/Default test.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-output/Default suite/testng-failed.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-output/ParallelExecution/test.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-output/ParallelExecution/test.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-output/ParallelExecution/testng-failed.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-output/bullet_point.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-output/collapseall.gif" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-output/emailable-report.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-output/failed.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-output/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-output/jquery-3.6.0.min.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-output/junitreports/TEST-TestCases.ConfigHybridTestCase.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-output/junitreports/TEST-TestCases.MainTest.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-output/navigator-bullet.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-output/passed.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-output/skipped.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-output/testng-failed.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-output/testng-reports.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-output/testng-reports.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-output/testng-reports1.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-output/testng-reports2.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-output/testng-results.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/testng.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.project" beforeDir="false" afterPath="$PROJECT_DIR$/.project" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/reports/ExtentReport.html" beforeDir="false" afterPath="$PROJECT_DIR$/reports/ExtentReport.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Config/Config.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Config/Config.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/resources/finalData_Configured.xlsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/finalData_Configured.xlsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -96,7 +34,7 @@
     "RunOnceActivity.git.unshallow": "true",
     "TestNG.ConfigHybridProdDev.executor": "Run",
     "TestNG.D:/Automation files/RT Script/RTConnect_ReWork_Configured2/ConfigAndHybridUpdated/testng.xml.executor": "Run",
-    "git-widget-placeholder": "Merging ConfigAndHybrid",
+    "git-widget-placeholder": "ConfigAndHybrid",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "D:/Automation files/RT Script/RTConnect_ReWork_Configured2/ConfigAndHybridUpdated",
     "project.structure.last.edited": "Project",
