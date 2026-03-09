@@ -36,6 +36,8 @@ public class QuoteSummaryPage extends UtilClass{
 		System.out.println(quoteNum);
 		String currSno = inputData.get("Sno");
 		int currRow = Integer.parseInt(currSno);
-		ExcelOperations.writeData(currRow,quoteNum);			
+		ExcelOperations.writeData(currRow,quoteNum);
+
+//        getValue(quoteNum);
 	}
 }

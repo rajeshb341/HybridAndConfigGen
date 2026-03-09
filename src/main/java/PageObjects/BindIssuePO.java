@@ -55,6 +55,10 @@ public class BindIssuePO
 	@FindBy(id="ContractName")
 	public WebElement ContractSelection;
 
-	
+    @FindBy(xpath="//*[text()='Sent To']")
+    public WebElement EmailTag;
+
+    @FindBy(xpath="//*[text()='Policy List']")
+    public WebElement PolTxt;
 	
 }

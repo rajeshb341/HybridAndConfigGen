@@ -35,6 +35,14 @@ import org.apache.logging.log4j.Logger;
 
 public class UtilClass extends BaseClass
 {
+
+    public static String qNo = "";
+
+    public void getValue(String value)
+    {
+        this.qNo = value;
+    }
+
 	protected WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
 
 	   public void waitToBeVisible(WebDriver driver, WebElement element) {
@@ -431,7 +439,7 @@ public class UtilClass extends BaseClass
 	    
 	    public static String openConfig(String currProperty) throws IOException 
 	    {
-            String filepath = "D:\\Automation files\\RT Script\\RTConnect_ReWork_Configured2\\ConfigAndHybridUpdated\\src\\main\\java\\Config\\Config.properties";
+            String filepath = System.getProperty("user.dir")+"\\src\\main\\java\\Config\\Config.properties";
 			FileInputStream objFile = new FileInputStream(filepath);
 			Properties prop = new Properties();
 			prop.load(objFile);

@@ -43,5 +43,12 @@ public class SubjecivityQuotePO
 	
 	@FindBy(xpath="//h6[text()='Subjectivity List']")
 	public WebElement SubjListWording;
-	
+
+    @FindBy(xpath="//button[@type='button' and contains(text(),'Quote Proposal')]")
+    public WebElement QuoteProposalUrl;
+
+    @FindBy(xpath="//*[text()='Sent To']")
+    public WebElement EmailTag;
+
+
 }

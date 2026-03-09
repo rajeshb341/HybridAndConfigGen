@@ -1,10 +1,13 @@
 package Pages;
 
+import java.io.File;
 import java.io.IOException;
 import java.util.*;
 import org.openqa.selenium.*;
 import Utils.*;
 import PageObjects.BindIssuePO;
+import Base.BaseClass;
+import Pages.SubjectivityQuote;
 
 public class BindIssue extends UtilClass
 {
@@ -125,6 +128,48 @@ public class BindIssue extends UtilClass
 		pageLoadWait(driver);
 		scroll(driver, BindPO.CreateBindCoverLetter);
 		click(driver, BindPO.CreateBindCoverLetter);
-	}
-	
+
+//        pageLoadWait(driver);
+//
+//        waitToBeVisible(driver, BindPO.PolTxt);
+//        scrollActions(driver, BindPO.EmailTag);
+//
+//        for(int i = 2 ; i <= 5 ; i++)
+//        {
+//            List<WebElement> element = driver.findElements(By.xpath("//div[contains(@class,'Documents__wrapperClass ')]//table//tbody//tr["+i+"]//button"));
+//
+//            if(!element.isEmpty())
+//            {
+//                element.get(0).click();
+//                waitInSeconds(driver, 3);
+//            }
+//            else
+//            {
+//                break ;
+//            }
+//        }
+//
+//
+//        String temporaryFolder = BaseClass.tempFolder;
+//        String finalfolderPath = SubjectivityQuote.finalFolderPath;
+//
+//        File temp = new File(temporaryFolder);
+//        File[] listOfFiles = temp.listFiles();
+//
+//        try {
+//            if (listOfFiles.length > 0) {
+//                for (int i = 0; i < listOfFiles.length; i++) {
+//                    if (listOfFiles[i].getName().contains(".pdf")) {
+//                        File latestFile = listOfFiles[i];
+//                        System.out.println("Latest File Name is : " + latestFile.getName());
+//                        latestFile.renameTo(new File(finalfolderPath + "/" + latestFile.getName()));
+//                        System.out.println(Arrays.toString(listOfFiles));
+//                    }
+//                }
+//            }
+//        } catch (Exception e) {
+//            System.out.println("No files found");
+//        }
+
+    }
 }

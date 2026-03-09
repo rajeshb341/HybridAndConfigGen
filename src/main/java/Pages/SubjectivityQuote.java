@@ -1,5 +1,6 @@
 package Pages;
 
+import Base.BaseClass;
 import org.openqa.selenium.By;
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
@@ -7,13 +8,15 @@ import org.openqa.selenium.WebElement;
 import Utils.UtilClass;
 import PageObjects.SubjecivityQuotePO;
 
+import java.io.File;
+import java.util.Arrays;
 import java.util.HashMap;
 
 
 public class SubjectivityQuote extends UtilClass
 {
 	WebDriver driver;
-	
+    public static String finalFolderPath = "";
 	SubjecivityQuotePO SubPO = new SubjecivityQuotePO(driver);
 	HomePage home = new HomePage(driver);
 	
@@ -23,7 +26,45 @@ public class SubjectivityQuote extends UtilClass
 	}
 
 	public void SubjHandler(SubjecivityQuotePO SubjPO, HashMap<String,String> inputData)
-	{	
+	{
+//        pageLoadWait(driver);
+//        scrollActions(driver,SubjPO.EmailTag);
+//        waitInSeconds(driver, 2);
+//
+//        try
+//        {
+//            String tempfolder = BaseClass.tempFolder;
+//            System.out.println("Temporary folder path is : " + tempfolder);
+//            String folderName = qNo;
+//            finalFolderPath = tempfolder + File.pathSeparator + folderName;
+//            new File(finalFolderPath).mkdirs();
+//            click(driver, SubjPO.QuoteProposalUrl);
+//            loaderValidation(driver);
+//            waitInSeconds(driver, 2);
+//
+//            File temp = new File(tempfolder);
+//            File[] listOfFiles = temp.listFiles();
+//
+//            if(listOfFiles.length > 0)
+//            {
+//                for(int i = 0; i < listOfFiles.length; i++)
+//                {
+//                    if(listOfFiles[i].getName().contains(".pdf"))
+//                    {
+//                        File latestFile = listOfFiles[i];
+//                        System.out.println("Latest File Name is : "+ latestFile.getName());
+//                        latestFile.renameTo(new File(finalFolderPath + "/" + latestFile.getName()));
+//                        System.out.println(Arrays.toString(listOfFiles));
+//                    }
+//                }
+//            }
+//
+//        }
+//        catch(Exception e)
+//        {
+//            e.printStackTrace();
+//        }
+
 		pageLoadWait(driver);
 		waitToBeClickable(driver, SubjPO.SubjectivitiesToggle);
 		click(driver, SubjPO.SubjectivitiesToggle);

@@ -14,8 +14,28 @@ public class BaseClass {
 
 public WebDriver driver;
 
+    public static String tempFolder, configFilePath = "";
+
+
+    static{
+
+        try
+        {
+            configFilePath = System.getProperty("user.dir") +"\\src\\main\\java\\Config\\Config.properties";
+            String filepath = configFilePath;
+            FileInputStream objFile = new FileInputStream(filepath);
+            Properties prop = new Properties();
+            prop.load(objFile);
+
+            tempFolder = System.getProperty("user.dir") + prop.getProperty("DocTempFolder");
+
+        } catch (Exception e) {
+             e.printStackTrace();
+        }
+
+    }
     public  WebDriver browserLaunching() throws IOException {
-		String filepath = "D:\\Automation files\\RT Script\\RTConnect_ReWork_Configured2\\ConfigAndHybridUpdated\\src\\main\\java\\Config\\Config.properties";
+		String filepath = System.getProperty("user.dir")+"\\src\\main\\java\\Config\\Config.properties";
 		FileInputStream objFile = new FileInputStream(filepath);
 
 		Properties prop = new Properties();
@@ -31,8 +51,8 @@ public WebDriver driver;
 	           put("credentials_enable_service", false);
 	           put("profile.password_manager_leak_detection", false);
 	        }});
-//	        chromeOptions.addArguments("--headless=new");
-//	        chromeOptions.addArguments("window-size=1920,1080");
+	        //chromeOptions.addArguments("--headless=new");
+	        chromeOptions.addArguments("window-size=1920,1080");
 	        chromeOptions.addArguments("--start-maximized");
 	        chromeOptions.addArguments("--disable-extensions");
 	        chromeOptions.addArguments("--disable-popup-blocking");
@@ -47,7 +67,7 @@ public WebDriver driver;
 			WebDriverManager.edgedriver().setup();
 	        EdgeOptions edgeoptions = new EdgeOptions();
 	        //edgeoptions.addArguments("--headless");
-	        edgeoptions.addArguments("--headless");
+	       // edgeoptions.addArguments("--headless");
 	        edgeoptions.addArguments("--start-maximized");
 	        edgeoptions.addArguments("--disable-extensions");
 	        edgeoptions.addArguments("--disable-popup-blocking");

@@ -91,27 +91,26 @@ public class ConfigHybridProdDev {
 //	 		Fpolicy.FindPolicyHandler(inputData);
 
 
-//			EndoPO = new EndorsementPO(driver);
-//    		Endo = new Endorsement(driver);
-//			Endo.EndoHandler(inputData, EndoPO);
-//
-//			if(inputData.get("OfficeName").equals("Boston"))
-//			{
-//	    		CancelBN100PO = new CancelReinstateBN100PO(driver);
-//			    CancelRei = new CancelAndReinstateBN100(driver);
-//	    		CancelRei.CanceReinstateHandler(inputData, CancelBN100PO);
-//			}
-//			else if(inputData.get("OfficeName").equals("Houston"))
-//			{
-//				CancelHoustonPO = new CancelReinstatePOHouston(driver);
-//	    		CancelHouston = new CancelAndReinstateHouston(driver);
-//				CancelHouston.CanceReinstateHandler(inputData, CancelHoustonPO);
-//			}
-	
+			EndoPO = new EndorsementPO(driver);
+    		Endo = new Endorsement(driver);
+			Endo.EndoHandler(inputData, EndoPO);
+
+			if(inputData.get("OfficeName").equals("Boston"))
+			{
+	    		CancelBN100PO = new CancelReinstateBN100PO(driver);
+			    CancelRei = new CancelAndReinstateBN100(driver);
+	    		CancelRei.CanceReinstateHandler(inputData, CancelBN100PO);
+			}
+			else if(inputData.get("OfficeName").equals("Houston"))
+            {
+                CancelHoustonPO = new CancelReinstatePOHouston(driver);
+                CancelHouston = new CancelAndReinstateHouston(driver);
+                CancelHouston.CanceReinstateHandler(inputData, CancelHoustonPO);
+            }
 //    	 }
 //    	 catch(Exception e)
 //    	 {
 //    		 e.printStackTrace();
-//    	 }			
-     }    
-} 
+//    	 }
+     }
+}

@@ -22,7 +22,7 @@ public class ExcelOperations extends UtilClass {
 		 BaseClass objBase = new BaseClass();
 		 HashMap<String,String> inputData;
 		  Object[][] objData;
-			 String filepath = "D:\\Automation files\\RT Script\\RTConnect_ReWork_Configured2\\ConfigAndHybridUpdated\\src\\test\\resources\\finalData_Configured.xlsx";
+			 String filepath = System.getProperty("user.dir")+"\\src\\test\\resources\\finalData_Configured.xlsx";
 			try {
 				filepath = openConfig("file_path");
 			} catch (IOException e) 
@@ -59,7 +59,7 @@ public class ExcelOperations extends UtilClass {
       }
 	 
 	 public static void writeData(int currRow,String submissionNo) throws IOException {
-		 String filepath="D:\\Automation files\\RT Script\\RTConnect_ReWork_Configured2\\ConfigAndHybridUpdated\\src\\test\\resources\\finalData_Configured.xlsx";
+		 String filepath = System.getProperty("user.dir")+"\\src\\test\\resources\\finalData_Configured.xlsx";
 		
 		 try 
 		{

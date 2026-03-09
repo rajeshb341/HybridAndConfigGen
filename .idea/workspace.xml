@@ -6,7 +6,19 @@
   <component name="ChangeListManager">
     <list default="true" id="10beb122-79c4-4d4c-9ddc-553d576c630b" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/reports/ExtentReport.html" beforeDir="false" afterPath="$PROJECT_DIR$/reports/ExtentReport.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Base/BaseClass.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Base/BaseClass.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Config/Config.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Config/Config.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/PageObjects/BindIssuePO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/PageObjects/BindIssuePO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/PageObjects/SubjecivityQuotePO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/PageObjects/SubjecivityQuotePO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Pages/BindIssue.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Pages/BindIssue.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Pages/QuoteSummaryPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Pages/QuoteSummaryPage.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Pages/SubjectivityQuote.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Pages/SubjectivityQuote.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Utils/ExcelOperations.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Utils/ExcelOperations.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Utils/UtilClass.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Utils/UtilClass.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/TestCases/ConfigHybridProdDev.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/TestCases/ConfigHybridProdDev.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/resources/finalData_Configured.xlsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/finalData_Configured.xlsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/testng.xml" beforeDir="false" afterPath="$PROJECT_DIR$/testng.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -16,18 +28,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "rajeshb341"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;rajeshb341&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/rajeshb341/qa-automation-core.git",
-    "accountId": "bef70774-c614-4686-8ac2-589b63c66909"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/rajeshb341/qa-automation-core.git&quot;,
+    &quot;accountId&quot;: &quot;bef70774-c614-4686-8ac2-589b63c66909&quot;
   }
-}]]></component>
+}</component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 6
 }</component>
@@ -36,22 +48,22 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "TestNG.ConfigHybridProdDev.executor": "Run",
-    "TestNG.D:/Automation files/RT Script/RTConnect_ReWork_Configured2/ConfigAndHybridUpdated/testng.xml.executor": "Run",
-    "git-widget-placeholder": "ConfigAndHybrid",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "D:/Automation files/RT Script/RTConnect_ReWork_Configured2/ConfigAndHybridUpdated",
-    "project.structure.last.edited": "Project",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.0"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;TestNG.ConfigHybridProdDev.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.D:/Automation files/RT Script/RTConnect_ReWork_Configured2/ConfigAndHybridUpdated/testng.xml.executor&quot;: &quot;Run&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;ConfigAndHybridUpdated&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/Automation files/RT Script/RTConnect_ReWork_Configured2/ConfigAndHybridUpdated&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;
   }
-}]]></component>
+}</component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="10beb122-79c4-4d4c-9ddc-553d576c630b" name="Changes" comment="" />
